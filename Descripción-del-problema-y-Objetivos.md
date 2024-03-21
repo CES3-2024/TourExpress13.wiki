@@ -1,4 +1,4 @@
-# Descripción del problema
+## Descripción del problema
 "Street Memories", es un pequeño emprendimiento que se especializa en la venta de
 recordatorios y productos relacionados con el GraffiTour en Medellín, brinda a los turistas la
 oportunidad de llevar consigo un pedazo tangible de la experiencia cultural que ofrece la
@@ -8,11 +8,14 @@ El emprendimiento realiza la venta de sus productos únicamente de forma presenc
 limita la capacidad de captación de un público más amplio y se centra en los turistas que
 visitan el GraffiTour, generando poco reconocimiento del emprendimiento y limitando su
 capacidad de crecer en el mercado.
-Objetivo General
+
+## Objetivo General
 Desarrollar una aplicación web para Street Memories que presente sus productos mediante un
 catálogo virtual. Incluyendo un ChatBot que permita la asignación de un guía turístico y
 proporcione información relacionada con el GraffiTour.
-Objetivos específicos
+
+## Objetivos específicos
+
 - Elicitar con el cliente para extraer los requerimientos del sistema.
 - Identificar y documentar los requisitos funcionales y no funcionales del sistema.
 - Diseñar la arquitectura e interfaz del sistema que garantice su escalabilidad y eficiencia.
